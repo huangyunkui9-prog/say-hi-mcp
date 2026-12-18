@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "say-hi-mcp",
+  "name": "Say Hi Remote MCP (Test)",
+  "version": "0.1.0",
+  "description": "A minimal remote Streamable HTTP MCP test plugin with a single say_hi tool.",
+  "author": {
+    "name": "huangyunkui9-prog",
+    "url": "https://github.com/huangyunkui9-prog"
+  },
+  "repository": "https://github.com/huangyunkui9-prog/say-hi-mcp",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "say_hi",
+        "url": "https://uniform-albany-aging-types.trycloudflare.com/mcp"
+      }
+    ]
+  }
+}
